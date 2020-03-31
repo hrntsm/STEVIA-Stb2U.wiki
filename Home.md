@@ -15,7 +15,7 @@ ST-Bridgeの規格を作成している [building SMART Japan の構造設計小
 
 ## 対応している機能
 
-+ 対象は ST-Bridge 1.4 (ver2 は非対応)
++ 対象は ST-Bridge 1.4 (ver2 は今後対応予定)
 + 部材の表示
   + 柱、間柱、大梁、小梁、ブレース、スラブ に対応
   + 壁、杭 は非対応
@@ -32,21 +32,27 @@ ST-Bridgeの規格を作成している [building SMART Japan の構造設計小
   + CFT、SRCは色変更に対応していないためマゼンタで表示
 + カメラのの焦点距離の設定
   + デフォルト値は50mm 
++ VR対応
 
-## Environment
+## 各操作モード
+
++ [Desktopモードの説明]()
++ [VRモードの説明]()
+
+## 開発環境
 
 + Unity 2018.4.13f1 で開発
 + Windows10 で動作確認
 
-## Lisence
+## ライセンス
 
 [MIT](./LICENSE)
 
-## Contact information
+## コンタクト
 
 詳細のお問い合わせ、バグ等については以下よりご連絡ください。
 
 + Twitter : [@hiron_rgkr](https://twitter.com/hiron_rgkr)
-+ URL : [https://rgkr-memo.blogspot.com/](https://rgkr-memo.blogspot.com/)
++ URL : [https://hrntsm.com/contact/](https://hrntsm.com/contact/)
 + E-mail : stevia(at)hrntsm.com 
   + change (at) to @
