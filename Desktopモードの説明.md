@@ -1,6 +1,6 @@
 # 起動方法
 
-<img src=./images/Desktop起動.png width=500>
+<img src=./images/DesktopWake.png width=500>
 
 起動画面で ①の”Desktopモード” ボタンを押すことで起動します。  
 ボタンを押すとに、②のファイルを選択するウインドウがポップアップするので、その際に読み込みたいST-Bridgeファイルを選んでください。
